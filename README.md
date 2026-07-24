@@ -7,12 +7,12 @@
 ## 📸 Интерфейс
 
 <p align="center">
-  <!-- Скриншот ПК версии (Занимает 60% ширины) -->
-  <img src="https://github.com/user-attachments/assets/15f3112b-d04b-4449-be3c-815e0a6decf8" alt="Noxify Player Desktop Interface" width="60%" style="vertical-align: middle; border-radius: 10px;" />
+  <!-- Скриншот ПК версии (Высота зафиксирована на 350px) -->
+  <img src="https://github.com/user-attachments/assets/15f3112b-d04b-4449-be3c-815e0a6decf8" alt="Noxify Player Desktop Interface" height="350" style="vertical-align: middle; border-radius: 10px;" />
   <!-- Невидимый отступ между картинками -->
   &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <!-- Скриншот мобильной версии (Занимает 28% ширины) -->
-  <img src="https://github.com/user-attachments/assets/402b565d-5780-40ac-9849-1d4cde578131" alt="Noxify Player Mobile Interface" width="28%" style="vertical-align: middle; border-radius: 10px;" />
+  <!-- Скриншот мобильной версии (Высота зафиксирована на 350px) -->
+  <img src="https://github.com/user-attachments/assets/402b565d-5780-40ac-9849-1d4cde578131" alt="Noxify Player Mobile Interface" height="350" style="vertical-align: middle; border-radius: 10px;" />
 </p>
 
 ---
