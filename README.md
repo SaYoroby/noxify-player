@@ -11,17 +11,15 @@
     <td align="center" width="65%">
       <b>💻 Версия для ПК (Windows)</b><br>
       <br>
-      <img width="1080" height="2400" alt="Noxify Player Desktop Interface" src="https://github.com/user-attachments/assets/56820b7e-6016-4224-b6b3-36d09ddfe3d5" style="border-radius: 12px; border: 1px solid #2A2A2A;" />
-
+      <img src="images/desktop.png" alt="Noxify Player Desktop Interface" width="100%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
     </td>
     <td align="center" width="35%">
       <b>📱 Мобильная версия (Android)</b><br>
       <br>
-      <img src="[images/mobile.png](https://github.com/user-attachments/assets/5f80d519-459e-4153-84f6-02bb63b28364)" alt="Noxify Player Mobile Interface" width="85%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
+      <img src="https://github.com/user-attachments/assets/aeb30f18-7d43-4dce-b9c4-671ea6774197"alt="Noxify Player Mobile Interface" width="85%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
     </td>
   </tr>
 </table>
-
 ---
 
 
