@@ -16,7 +16,7 @@
     <td align="center" width="35%">
       <b>📱 Мобильная версия (Android)</b><br>
       <br>
-      <img src="https://github.com/user-attachments/assets/aeb30f18-7d43-4dce-b9c4-671ea6774197"alt="Noxify Player Mobile Interface" width="85%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
+      <img src="https://github.com/user-attachments/assets/2612511f-5a16-4c38-9570-ebdcf09bea4f"alt="Noxify Player Mobile Interface" width="85%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
     </td>
   </tr>
 </table>
