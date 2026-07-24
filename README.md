@@ -4,22 +4,17 @@
 
 ---
 
-## 📸 Галерея интерфейса (ПК & Мобильный)
+## 📸 Галерея интерфейса
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="65%">
-      <b>💻 Версия для ПК (Windows)</b><br>
-      <br>
-      <img src="https://github.com/user-attachments/assets/15f3112b-d04b-4449-be3c-815e0a6decf8" alt="Noxify Player Desktop Interface" width="100%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
-    </td>
-    <td align="center" width="35%">
-      <b>📱 Мобильная версия (Android)</b><br>
-      <br>
-      <img src="https://github.com/user-attachments/assets/402b565d-5780-40ac-9849-1d4cde578131 "alt="Noxify Player Mobile Interface" width="85%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <!-- Скриншот ПК версии (Занимает 60% ширины) -->
+  <img src="https://github.com/user-attachments/assets/15f3112b-d04b-4449-be3c-815e0a6decf8" alt="Noxify Player Desktop Interface" width="60%" style="vertical-align: middle; border-radius: 10px;" />
+  <!-- Невидимый отступ между картинками -->
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <!-- Скриншот мобильной версии (Занимает 28% ширины) -->
+  <img src="https://github.com/user-attachments/assets/402b565d-5780-40ac-9849-1d4cde578131" alt="Noxify Player Mobile Interface" width="28%" style="vertical-align: middle; border-radius: 10px;" />
+</p>
+
 ---
 
 
