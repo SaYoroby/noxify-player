@@ -11,7 +11,8 @@
     <td align="center" width="65%">
       <b>💻 Версия для ПК (Windows)</b><br>
       <br>
-      <img src="[images/desktop.png](https://github.com/user-attachments/assets/b1592467-b5be-430e-abcc-010c6dd6aadb)" alt="Noxify Player Desktop Interface" width="100%" style="border-radius: 12px; border: 1px solid #2A2A2A;">
+      <img width="1080" height="2400" alt="Noxify Player Desktop Interface" src="https://github.com/user-attachments/assets/56820b7e-6016-4224-b6b3-36d09ddfe3d5" style="border-radius: 12px; border: 1px solid #2A2A2A;" />
+
     </td>
     <td align="center" width="35%">
       <b>📱 Мобильная версия (Android)</b><br>
